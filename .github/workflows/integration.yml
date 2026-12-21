@@ -23,7 +23,7 @@ jobs:
         # renovate: datasource=docker depName=hashicorp/vault
         vault: ['2.2.2', '2.1.2', '2.0.4']
         # renovate: datasource=docker depName=quay.io/keycloak/keycloak
-        keycloak: ['26.8.3', '26.7.5', '26.6.4']
+        keycloak: ['26.8.4', '26.7.5', '26.6.4']
         # dynamic: Keycloak derives its hostname per request. fixed (KC_HOSTNAME
         # pinned, integration/hostname-fixed.yml) runs once, on the compose
         # defaults: the include leaves vault/keycloak empty, so it tracks the

@@ -24,7 +24,7 @@ name: vkp-integration
 
 services:
   keycloak:
-    image: quay.io/keycloak/keycloak:${KEYCLOAK_VERSION:-26.8.3}
+    image: quay.io/keycloak/keycloak:${KEYCLOAK_VERSION:-26.8.4}
     command: ["start-dev"]
     environment:
       KC_BOOTSTRAP_ADMIN_USERNAME: admin
